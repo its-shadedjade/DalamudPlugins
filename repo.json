@@ -3,7 +3,7 @@
     "Author": "its-shadedjade",
     "Name": "Snapshot",
     "InternalName": "Snapshot",
-    "AssemblyVersion": "0.0.43.0",
+    "AssemblyVersion": "0.0.44.0",
     "Description": "Save emote photos as PNGs. Use /snapphoto to choose burst mode, effects and print formats. The game view briefly switches to the camera during capture.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -19,13 +19,13 @@
     "Punchline": "Take selfies and instant prints with /visage and /photograph.",
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/its-shadedjade/DalamudPlugins",
-    "Changelog": "Visage selfies, three-pose bursts and optional lighting effects. Photograph supports originals and framed prints with vintage fade and light grain.",
-    "LastUpdate": 1798509350,
+    "Changelog": "Settings are grouped into General settings, Photograph and Visage. Hover over each selfie effect to see what it does.",
+    "LastUpdate": 1798511742,
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.43/Snapshot-0.0.43.zip",
-    "DownloadLinkUpdate": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.43/Snapshot-0.0.43.zip",
-    "DownloadLinkTesting": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.43/Snapshot-0.0.43.zip"
+    "DownloadLinkInstall": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.44/Snapshot-0.0.44.zip",
+    "DownloadLinkUpdate": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.44/Snapshot-0.0.44.zip",
+    "DownloadLinkTesting": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.44/Snapshot-0.0.44.zip"
   }
 ]
