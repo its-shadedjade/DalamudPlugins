@@ -15,18 +15,16 @@ Take selfies and instant prints in FINAL FANTASY XIV with Dalamud. Snapshot save
 
 3. Enter `/xlplugins`, search for **Snapshot** and select **Install**. Future updates appear in the same installer.
 
-If you previously installed Snapshot as a development plugin, disable that copy and remove its **Dev Plugin Locations** entry first.
-
-## Take a photo
+## Commands
 
 | Command | Action |
 | --- | --- |
-| `/visage` | Take a selfie at the peace sign. Enable Visage burst for three poses. |
-| `/photograph` | Capture an original, a framed print or both. |
-| `/snapphoto` | Choose a save folder, effects, framing guide and burst settings. |
-| `/snapphoto off` | Pause automatic capture. |
-| `/snapphoto on` | Resume automatic capture. |
+| `/snapphoto` | Open configuration settings. |
+| `/snapphoto on` | Enable automatic capture. |
+| `/snapphoto off` | Disable automatic capture. |
+| `/visage` | Take a selfie at the second pose or use burst mode to capture each pose. |
+| `/photograph` | Save the original screen-space image, a framed print, or both. |
 
-Use an emote unlocked on your character and let its animation finish. The HUD briefly disappears during capture. By default, photos go to the **Snapshot** folder on your Windows desktop.
+Use either emote and let its animation finish. The HUD briefly disappears during capture. By default, photos go to the **Snapshot** folder on your Windows desktop.
 
 This is an independent third-party plugin. Only add repositories you trust.

@@ -33,15 +33,17 @@ section{padding:46px 0;border-top:1px solid var(--line)}
 .copy{background:white;border:1px solid #bed0c6;padding:6px 6px 6px 15px;border-radius:13px;gap:8px;flex:1;max-width:695px;min-width:0}
 input{background:none;border:0;min-width:0;width:100%;color:var(--ink);font:14px ui-monospace,monospace}
 button{white-space:nowrap;min-width:120px}
-ol,.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;margin:36px 0 20px;list-style:none;padding:0}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;margin:36px 0 20px;list-style:none;padding:0}
 li:before{content:attr(data-n);display:block;color:var(--jade);font:700 14px monospace;margin-bottom:10px}
 b,strong{font-weight:680}
 code{font-size:.95em;color:#13594b;background:#e5ede4;padding:2px 5px;border-radius:4px}
 small,footer{color:#4c665d}
 small{font-size:14px}
-.modes h3{margin:0 0 9px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:16px 36px;margin:30px 0}
+dd{margin:0}
+@media(max-width:540px){dl{grid-template-columns:1fr;gap:6px}dd{margin-bottom:12px}}
 footer{padding:24px 0 35px;border-top:1px solid var(--line);flex-wrap:wrap}
-@media(max-width:850px){.hero{grid-template-columns:1fr}.art{max-width:420px;margin:18px auto 0}.hero{padding:37px 0 18px}.copy{flex-basis:100%}ol,.modes{grid-template-columns:1fr;gap:21px;margin:24px 0}li{display:flex;gap:14px}li:before{margin:6px 0}section{padding:30px 0}.lede{max-width:600px}}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.art{max-width:420px;margin:18px auto 0}.hero{padding:37px 0 18px}.copy{flex-basis:100%}ol{grid-template-columns:1fr;gap:21px;margin:24px 0}li{display:flex;gap:14px}li:before{margin:6px 0}section{padding:30px 0}.lede{max-width:600px}}
 @media(max-width:500px){.brand{font-size:15px}nav{gap:12px;font-size:13px}header{gap:5px}.button,button{padding:13px 15px}.actions{gap:16px;font-size:14px}button{min-width:96px}h1{font-size:19vw}}
 </style>
 </head>
@@ -95,16 +97,20 @@ footer{padding:24px 0 35px;border-top:1px solid var(--line);flex-wrap:wrap}
 <li data-n="02"><div>Paste the repository link above. Click <strong>+</strong> and save your settings.</div></li>
 <li data-n="03"><div>Open <code>/xlplugins</code>, search for <strong>Snapshot</strong> and click <strong>Install</strong>. Get updates here too.</div></li>
 </ol>
-<small>Already using the dev version? Disable it and remove its Dev Plugin Locations entry before installing.</small>
 </section>
-<section><h2>Your first photo</h2>
-<div class="modes"><div><h3><code>/visage</code></h3>Catch the wink and peace sign. For all three poses, turn on Visage burst and let the animation finish.</div>
-<div><h3><code>/photograph</code></h3>Save an original, a framed print or both. Add vintage fade and light grain for an instant-film look.</div>
-<div><h3><code>/snapphoto</code></h3>Pick a folder, turn on the framing guide or customize effects. Photos save to Desktop → Snapshot by default.</div></div>
-<small>Use an emote your character has unlocked. The view briefly switches and the HUD disappears during capture.</small>
+<section><h2>Commands</h2>
+<dl>
+<dt><code>/snapphoto</code></dt><dd>Open configuration settings.</dd>
+<dt><code>/snapphoto on</code></dt><dd>Enable automatic capture.</dd>
+<dt><code>/snapphoto off</code></dt><dd>Disable automatic capture.</dd>
+<dt><code>/visage</code></dt><dd>Take a selfie at the second pose or use burst mode to capture each pose.</dd>
+<dt><code>/photograph</code></dt><dd>Save the original screen-space image, a framed print, or both.</dd>
+</dl>
+<p>Use either emote and let its animation finish. The HUD briefly disappears during capture. By default, photos go to the <strong>Snapshot</strong> folder on your Windows desktop.</p>
+<small>This is an independent third-party plugin. Only add repositories you trust.</small>
 </section>
 </main>
-<footer><span>Independent third-party plugin · Dalamud API 15</span><nav><a href="https://github.com/its-shadedjade/DalamudPlugins/releases">Releases</a><a href="https://github.com/its-shadedjade/DalamudPlugins/issues">Report an issue</a></nav></footer>
+<footer><span>Snapshot · Dalamud API 15</span><nav><a href="https://github.com/its-shadedjade/DalamudPlugins/releases">Releases</a><a href="https://github.com/its-shadedjade/DalamudPlugins/issues">Report an issue</a></nav></footer>
 <script>
 const button = document.querySelector('button');
 const field = document.querySelector('input');
