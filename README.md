@@ -25,6 +25,8 @@ Take selfies and instant prints in FINAL FANTASY XIV with Dalamud. Snapshot save
 | `/visage` | Take a selfie at the second pose or use burst mode to capture each pose. |
 | `/photograph` | Save the original screen-space image, a framed print, or both. |
 
-Use either emote and let its animation finish. The HUD briefly disappears during capture. By default, photos go to the **Snapshot** folder on your Windows desktop.
+Use either emote and let its animation finish.<br>
+The HUD briefly disappears during capture.<br>
+By default, photos go to the **Snapshot** folder on your Windows desktop.
 
 This is an independent third-party plugin. Only add repositories you trust.

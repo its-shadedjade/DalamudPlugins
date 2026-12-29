@@ -24,9 +24,8 @@ h1{font-size:clamp(72px,9vw,125px);margin:11px 0 18px}
 h1 span{color:var(--coral)}
 h2{font-size:clamp(36px,4vw,52px)}
 .lede{max-width:465px;font-size:clamp(18px,1.6vw,21px);margin:0 0 28px}
-.actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-button{display:inline-block;background:var(--jade);color:white;border:0;font:650 15px system-ui;padding:15px 22px;border-radius:9px;cursor:pointer;text-decoration:none}
-button:hover{background:#0b483c}
+.download,button{display:inline-block;background:var(--jade);color:white;border:0;font:650 15px system-ui;padding:15px 22px;border-radius:9px;cursor:pointer;text-decoration:none}
+.download:hover,button:hover{background:#0b483c}
 .art{width:100%;display:block}
 section{padding:46px 0;border-top:1px solid var(--line)}
 .install{flex-wrap:wrap;gap:22px}
@@ -44,7 +43,7 @@ dd{margin:0}
 @media(max-width:540px){dl{grid-template-columns:1fr;gap:6px}dd{margin-bottom:12px}}
 footer{padding:24px 0 35px;border-top:1px solid var(--line);flex-wrap:wrap}
 @media(max-width:850px){.hero{grid-template-columns:1fr}.art{max-width:420px;margin:18px auto 0}.hero{padding:37px 0 18px}.copy{flex-basis:100%}ol{grid-template-columns:1fr;gap:21px;margin:24px 0}li{display:flex;gap:14px}li:before{margin:6px 0}section{padding:30px 0}.lede{max-width:600px}}
-@media(max-width:500px){.brand{font-size:15px}nav{gap:12px;font-size:13px}header{gap:5px}button{padding:13px 15px}.actions{gap:16px;font-size:14px}button{min-width:96px}h1{font-size:19vw}}
+@media(max-width:500px){.brand{font-size:15px}nav{gap:12px;font-size:13px}header{gap:5px}.download,button{padding:13px 15px}button{min-width:96px}h1{font-size:19vw}}
 </style>
 </head>
 <body>
@@ -56,7 +55,7 @@ footer{padding:24px 0 35px;border-top:1px solid var(--line);flex-wrap:wrap}
 <div class="label">Dalamud plugin &nbsp; / &nbsp; v0.0.43</div>
 <h1>Snapshot<span>.</span></h1>
 <p class="lede">Take a selfie with friends or make a vintage instant print. Snapshot saves your FINAL FANTASY XIV emote photos as PNGs on your PC.</p>
-<div class="actions"><button type="button" aria-live="polite">Copy Dalamud repo link</button><a href="https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.43/Snapshot-0.0.43.zip">Download ZIP</a></div>
+<a class="download" href="https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.43/Snapshot-0.0.43.zip">Download ZIP</a>
 </div>
 <svg class="art" viewBox="0 0 520 390" aria-hidden="true">
 <defs>
@@ -106,30 +105,31 @@ footer{padding:24px 0 35px;border-top:1px solid var(--line);flex-wrap:wrap}
 <dt><code>/visage</code></dt><dd>Take a selfie at the second pose or use burst mode to capture each pose.</dd>
 <dt><code>/photograph</code></dt><dd>Save the original screen-space image, a framed print, or both.</dd>
 </dl>
-<p>Use either emote and let its animation finish. The HUD briefly disappears during capture. By default, photos go to the <strong>Snapshot</strong> folder on your Windows desktop.</p>
+<p>Use either emote and let its animation finish.<br>
+The HUD briefly disappears during capture.<br>
+By default, photos go to the <strong>Snapshot</strong> folder on your Windows desktop.</p>
 <small>This is an independent third-party plugin. Only add repositories you trust.</small>
 </section>
 </main>
 <footer><span>Snapshot · Dalamud API 15</span><nav><a href="https://github.com/its-shadedjade/DalamudPlugins/releases">Releases</a><a href="https://github.com/its-shadedjade/DalamudPlugins/issues">Report an issue</a></nav></footer>
 <script>
 const field = document.querySelector('.copy input');
-document.querySelectorAll('.actions button, .copy button').forEach(button => {
-  const label = button.textContent;
-  let timer;
-  button.onclick = async () => {
-    clearTimeout(timer);
-    try {
-      await navigator.clipboard.writeText(field.value);
-      button.textContent = 'Link copied!';
-    } catch {
-      field.focus();
-      field.select();
-      field.scrollIntoView({block: 'center'});
-      button.textContent = 'Copy manually';
-    }
-    timer = setTimeout(() => button.textContent = label, 3000);
-  };
-});
+const button = document.querySelector('.copy button');
+const label = button.textContent;
+let timer;
+button.onclick = async () => {
+  clearTimeout(timer);
+  try {
+    await navigator.clipboard.writeText(field.value);
+    button.textContent = 'Link copied!';
+  } catch {
+    field.focus();
+    field.select();
+    field.scrollIntoView({block: 'center'});
+    button.textContent = 'Copy manually';
+  }
+  timer = setTimeout(() => button.textContent = label, 3000);
+};
 </script>
 </body>
 </html>
