@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snapshot — Photography for Dalamud</title>
+<meta name="description" content="Capture selfies and vintage instant prints in FINAL FANTASY XIV. Install Snapshot through Dalamud.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#143e36;--paper:#faf7ed;--line:#d4dacf;--jade:#116453;--coral:#f47e5b}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(1120px,90%);margin:auto}
+header,footer,nav,.brand,.install,.copy{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{gap:10px;font-weight:750;font-size:18px;letter-spacing:-.5px}
+a{color:inherit;text-underline-offset:4px}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav,footer{font-size:14px;font-weight:550}
+.hero{display:grid;grid-template-columns:1.07fr 1fr;align-items:center;padding:44px 0 42px}
+.label{font:700 12px/1.5 ui-monospace,monospace;letter-spacing:1.8px;text-transform:uppercase}
+h1,h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.065em;line-height:1.05;margin:0}
+h1{font-size:clamp(72px,9vw,125px);margin:11px 0 18px}
+h1 span{color:var(--coral)}
+h2{font-size:clamp(36px,4vw,52px)}
+.lede{max-width:465px;font-size:clamp(18px,1.6vw,21px);margin:0 0 28px}
+.actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.button,button{display:inline-block;background:var(--jade);color:white;border:0;font:650 15px system-ui;padding:15px 22px;border-radius:9px;cursor:pointer;text-decoration:none}
+.button:hover,button:hover{background:#0b483c}
+.art{width:100%;display:block}
+section{padding:46px 0;border-top:1px solid var(--line)}
+.install{flex-wrap:wrap;gap:22px}
+.copy{background:white;border:1px solid #bed0c6;padding:6px 6px 6px 15px;border-radius:13px;gap:8px;flex:1;max-width:695px;min-width:0}
+input{background:none;border:0;min-width:0;width:100%;color:var(--ink);font:14px ui-monospace,monospace}
+button{white-space:nowrap;min-width:120px}
+ol,.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;margin:36px 0 20px;list-style:none;padding:0}
+li:before{content:attr(data-n);display:block;color:var(--jade);font:700 14px monospace;margin-bottom:10px}
+b,strong{font-weight:680}
+code{font-size:.95em;color:#13594b;background:#e5ede4;padding:2px 5px;border-radius:4px}
+small,footer{color:#4c665d}
+small{font-size:14px}
+.modes h3{margin:0 0 9px}
+footer{padding:24px 0 35px;border-top:1px solid var(--line);flex-wrap:wrap}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.art{max-width:420px;margin:18px auto 0}.hero{padding:37px 0 18px}.copy{flex-basis:100%}ol,.modes{grid-template-columns:1fr;gap:21px;margin:24px 0}li{display:flex;gap:14px}li:before{margin:6px 0}section{padding:30px 0}.lede{max-width:600px}}
+@media(max-width:500px){.brand{font-size:15px}nav{gap:12px;font-size:13px}header{gap:5px}.button,button{padding:13px 15px}.actions{gap:16px;font-size:14px}button{min-width:96px}h1{font-size:19vw}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg width="33" height="29" viewBox="0 0 36 30" aria-hidden="true"><path fill="#116453" d="M4 5h6l3-4h10l3 4h6q4 0 4 4v16q0 4-4 4H4q-4 0-4-4V9q0-4 4-4"/><circle cx="18" cy="16" r="8" fill="#faf7ed"/><circle cx="18" cy="16" r="5" fill="#f47e5b"/><circle cx="30" cy="10" r="2" fill="white"/></svg>its-shadedjade</div>
+<nav><a href="#install">Install</a><a href="https://github.com/its-shadedjade/DalamudPlugins">GitHub ↗</a></nav></header>
+<main>
+<div class="hero">
+<div>
+<div class="label">Dalamud plugin &nbsp; / &nbsp; v0.0.43</div>
+<h1>Snapshot<span>.</span></h1>
+<p class="lede">Take a selfie with friends or make a vintage instant print. Snapshot saves your FINAL FANTASY XIV emote photos as PNGs on your PC.</p>
+<div class="actions"><a class="button" href="#install">Install with Dalamud ↓</a><a href="https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.43/Snapshot-0.0.43.zip">Download ZIP</a></div>
+</div>
+<svg class="art" viewBox="0 0 520 390" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f69a76"/><stop offset="1" stop-color="#ffe0a0"/></linearGradient>
+<linearGradient id="night" x2="0" y2="1"><stop stop-color="#204959"/><stop offset="1" stop-color="#7bb4a7"/></linearGradient>
+<filter id="shadow" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="2" dy="9" stdDeviation="8" flood-color="#41311f" flood-opacity=".19"/></filter>
+<path id="star" d="M0-17Q1-2 12 0Q1 2 0 17Q-2 1-12 0Q-2-1 0-17"/>
+<path id="pine" d="M0 0l-5 16h3l-6 14h4l-7 14h22L4 30h4L2 16h3z"/>
+</defs>
+<g transform="rotate(-12 172 187)" filter="url(#shadow)">
+<rect x="48" y="38" width="249" height="295" rx="3" fill="#fffef8"/>
+<path fill="url(#night)" d="M62 52h221v221H62z"/>
+<g fill="#fff2c9"><path d="M143 78a30 30 0 1 0 24 48 33 33 0 0 1-24-48"/><use href="#star" transform="translate(95 91) scale(.5)"/><use href="#star" transform="translate(186 80) scale(.3)"/><circle cx="89" cy="148" r="2"/><circle cx="183" cy="136" r="2"/></g>
+<path fill="#406b78" d="M62 163l38 18 59-54 38 33 45-11 41 30v94H62z"/>
+<path fill="#265261" d="M62 175l66 32 55-36 100 31v71H62z"/>
+<g fill="#133d43"><path d="M62 210q84 26 221 31v32H62z"/><use href="#pine" transform="translate(86 153) scale(1.7)"/><use href="#pine" transform="translate(111 178) scale(1.3)"/><use href="#pine" x="134" y="192"/></g>
+</g>
+<g transform="rotate(9 317 213)" filter="url(#shadow)">
+<rect x="183" y="53" width="266" height="313" rx="3" fill="#fffef8"/>
+<path fill="url(#sky)" d="M198 68h236v236H198z"/>
+<circle cx="287" cy="154" r="43" fill="#fff2be"/>
+<path d="M198 185l32-19 18 5 72-43 53 44 61-34v88H198" fill="#de8266"/>
+<path d="M198 176l80 37 74-40 82 23v50H198" fill="#996668"/>
+<path fill="#49928c" d="M198 221h236v83H198z"/>
+<path d="M198 228h236m-211 11h94m-39 10h50m-72 11h55m-27 10h18" stroke="#ffdaa2" stroke-width="3"/>
+<path d="M198 238q35 3 59 41l177-42v67H198" fill="#22655e"/>
+<g fill="#133e39"><use href="#pine" transform="translate(400 144) scale(2.9)"/><use href="#pine" transform="translate(367 176) scale(2)"/><use href="#pine" transform="translate(338 211) scale(1.3)"/><path d="M198 260q100 56 236-39v83H198z"/></g>
+<path d="M308 331c-9-15-24-2 0 12 24-14 9-27 0-12" fill="#ef7959"/>
+</g>
+<use href="#star" x="454" y="44" fill="#ed744e"/><use href="#star" transform="translate(479 69) scale(.6)" fill="#166251"/>
+</svg>
+</div>
+<section id="install">
+<div class="install"><h2>Install Snapshot</h2>
+<div class="copy"><input readonly aria-label="Custom plugin repository URL" value="https://raw.githubusercontent.com/its-shadedjade/DalamudPlugins/main/repo.json" onclick="this.select()"><button type="button" aria-live="polite">Copy link</button></div></div>
+<ol>
+<li data-n="01"><div>Open <code>/xlsettings</code> in game. Select <strong>Experimental</strong> and find <strong>Custom Plugin Repositories</strong>.</div></li>
+<li data-n="02"><div>Paste the repository link above. Click <strong>+</strong> and save your settings.</div></li>
+<li data-n="03"><div>Open <code>/xlplugins</code>, search for <strong>Snapshot</strong> and click <strong>Install</strong>. Get updates here too.</div></li>
+</ol>
+<small>Already using the dev version? Disable it and remove its Dev Plugin Locations entry before installing.</small>
+</section>
+<section><h2>Your first photo</h2>
+<div class="modes"><div><h3><code>/visage</code></h3>Catch the wink and peace sign. For all three poses, turn on Visage burst and let the animation finish.</div>
+<div><h3><code>/photograph</code></h3>Save an original, a framed print or both. Add vintage fade and light grain for an instant-film look.</div>
+<div><h3><code>/snapphoto</code></h3>Pick a folder, turn on the framing guide or customize effects. Photos save to Desktop → Snapshot by default.</div></div>
+<small>Use an emote your character has unlocked. The view briefly switches and the HUD disappears during capture.</small>
+</section>
+</main>
+<footer><span>Independent third-party plugin · Dalamud API 15</span><nav><a href="https://github.com/its-shadedjade/DalamudPlugins/releases">Releases</a><a href="https://github.com/its-shadedjade/DalamudPlugins/issues">Report an issue</a></nav></footer>
+<script>
+const button = document.querySelector('button');
+const field = document.querySelector('input');
+button.onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(field.value);
+    button.textContent = 'Copied!';
+  } catch {
+    field.focus();
+    field.select();
+    button.textContent = 'Copy manually';
+  }
+  setTimeout(() => button.textContent = 'Copy link', 3000);
+};
+</script>
+</body>
+</html>
