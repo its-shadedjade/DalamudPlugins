@@ -19,6 +19,7 @@
     "Punchline": "Take selfies and instant prints with /visage and /photograph.",
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/its-shadedjade/DalamudPlugins",
+    "IconUrl": "https://raw.githubusercontent.com/its-shadedjade/DalamudPlugins/main/images/icon.png",
     "Changelog": "Select Open folder under General settings in /snapphoto to view your saved photos in File Explorer.",
     "LastUpdate": 1798514455,
     "IsHide": false,
