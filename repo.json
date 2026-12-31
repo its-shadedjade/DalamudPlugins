@@ -3,7 +3,7 @@
     "Author": "its-shadedjade",
     "Name": "Snapshot",
     "InternalName": "Snapshot",
-    "AssemblyVersion": "0.0.45.0",
+    "AssemblyVersion": "0.0.46.0",
     "Description": "Save emote photos as PNGs. Use /snapphoto to choose burst mode, effects and print formats. The game view briefly switches to the camera during capture.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,13 +20,13 @@
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/its-shadedjade/DalamudPlugins",
     "IconUrl": "https://raw.githubusercontent.com/its-shadedjade/DalamudPlugins/main/images/icon.png",
-    "Changelog": "Select Open folder under General settings in /snapphoto to view your saved photos in File Explorer.",
-    "LastUpdate": 1798514455,
+    "Changelog": "Photograph prepares the view earlier and gives slower frames more time before the flash. This should reduce missed shots.",
+    "LastUpdate": 1798729730,
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.45/Snapshot-0.0.45.zip",
-    "DownloadLinkUpdate": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.45/Snapshot-0.0.45.zip",
-    "DownloadLinkTesting": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.45/Snapshot-0.0.45.zip"
+    "DownloadLinkInstall": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.46/Snapshot-0.0.46.zip",
+    "DownloadLinkUpdate": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.46/Snapshot-0.0.46.zip",
+    "DownloadLinkTesting": "https://github.com/its-shadedjade/DalamudPlugins/releases/download/v0.0.46/Snapshot-0.0.46.zip"
   }
 ]
